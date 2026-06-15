@@ -1,0 +1,106 @@
+/* 1. Основные стили */
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+body > * {
+    flex-shrink: 0;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+/* Компонент навигации */
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Стили видео-секции */
+.hero-video {
+    background-color: #212529;
+    padding: 60px 0;
+    border-bottom: 4px solid #ffc107;
+}
+
+/* Карточки товаров */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.product-card .card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Стили миниатюр изображений в галерее */
+.img-thumbnail {
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    object-fit: cover;
+    height: 200px;
+}
+
+.img-thumbnail:hover {
+    transform: scale(1.03);
+    opacity: 0.9;
+}
+
+/* Карточки отзывов */
+#reviews .card {
+    transition: transform 0.3s ease;
+}
+
+#reviews .card:hover {
+    transform: translateY(-2px);
+}
+
+/* Подвал (градиентный фон) */
+footer {
+    background: linear-gradient(135deg, #1f2327 0%, #111416 100%);
+}
+
+/* Ссылки на соцсети */
+.social-links a {
+    transition: color 0.2s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+.social-links a:hover {
+    color: #ffc107 !important;
+    transform: scale(1.15);
+}
+
+/* Модальные окна */
+.modal-content {
+    border-radius: 8px;
+    border: none;
+}
+
+/* Адаптивные стили для мобильных устройств */
+@media (max-width: 768px) {
+    .hero-video h1 {
+        font-size: 1.8rem;
+    }
+    .hero-video p {
+        font-size: 1rem;
+    }
+    .product-card .card-img-top {
+        height: 200px;
+    }
+    .img-thumbnail {
+        height: 140px;
+    }
+}
